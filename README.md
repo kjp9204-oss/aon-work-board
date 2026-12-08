@@ -4,7 +4,7 @@
 
 - 게시 대상: `kjp9204-oss/aon-work-board`
 - 검토 승인 후 사용할 주소: `https://kjp9204-oss.github.io/aon-work-board/`
-- 화면 원본: `kjp9204-oss/aon-work-dashboard` 커밋 `397ab7dbcfc672753a08af6453e74147bede8ece`의 `server/public`. 새 작업본에서 Google 로그인과 저장 연결, 기존 에이온 로고·아이보리 화면, 센터 운영과 AI 협업 메뉴를 반영했습니다.
+- 화면 원본: 원본 저장소는 비공개 보관(`blog-workroom`, 태그 `archive/aon-today-center-20261208`). 새 작업본에서 Google 로그인과 저장 연결, 기존 에이온 로고·아이보리 화면, 센터 운영과 AI 협업 메뉴를 반영했습니다.
 - 기존 ChatGPT 사이트와 원본 저장소는 보관합니다.
 
 ## 화면과 데이터
